@@ -13,8 +13,8 @@ Calculadora de terminal com as quatro operações básicas, feita para praticar 
 ## Como usar
 
 ```bash
-git clone https://github.com/jptragino-dev/calculadora-pyhton.git
-cd calculadora-pyhton
+git clone https://github.com/jptragino-dev/calculadora-python.git
+cd calculadora-python
 python calculadora.py
 ```
 
